@@ -1,0 +1,241 @@
+/* Overall page */
+
+body {
+    background-color: #FAF9F6;
+    color: #24313A;
+    font-family: "Avenir", "Avenir Next", sans-serif;
+    font-size: 17px;
+    line-height: 1.8;
+}
+
+/* Main content */
+
+main.content {
+    max-width: 950px;
+    margin: auto;
+}
+
+/* Main title */
+
+h1.title {
+    font-size: 3.2rem;
+    font-weight: 700;
+    letter-spacing: -1.5px;
+}
+
+/* Section headings */
+
+h2 {
+    font-size: 2rem;
+    font-weight: 650;
+    color: #203A43;
+    margin-top: 70px;
+    padding-bottom: 12px;
+    border-bottom: 2px solid #D7E1E3;
+}
+
+h3 {
+    font-size: 1.4rem;
+    color: #40636D;
+    margin-top: 35px;
+}
+
+/* Paragraphs */
+
+p {
+    margin-bottom: 22px;
+}
+
+/* Charts and visualizations */
+
+.cell-output-display {
+    background: white;
+    border: 1px solid #E5E8EA;
+    border-radius: 10px;
+    padding: 15px;
+    margin-top: 25px;
+    margin-bottom: 35px;
+    overflow-x: auto;
+}
+
+/* Table of contents */
+
+#TOC {
+    font-size: 0.9rem;
+}
+
+#TOC a {
+    color: #52666F;
+}
+
+#TOC a:hover {
+    color: #D46A4C;
+}
+
+/* Links */
+
+a {
+    color: #B65D45;
+}
+
+a:hover {
+    color: #843C2B;
+}
+
+/* Code blocks */
+
+pre {
+    border-radius: 8px;
+    background-color: #F0F2F3;
+}
+
+/* Mobile responsiveness */
+
+@media (max-width: 768px) {
+    h1.title {
+        font-size: 2.2rem;
+    }
+
+    main.content {
+        padding: 0 15px;
+    }
+}
+
+/* Force Avenir throughout the Quarto website */
+
+body,
+.quarto-title,
+.quarto-title-block,
+#quarto-content,
+main.content,
+p,
+h1, h2, h3, h4, h5, h6,
+nav,
+.sidebar,
+#TOC,
+table {
+    font-family: "Avenir", "Avenir Next", sans-serif !important;
+}
+
+/* Table of contents */
+
+/* =====================================
+   TABLE OF CONTENTS
+   ===================================== */
+
+
+
+/* Table of contents container */
+#TOC {
+    background-color: #333333;
+    padding: 20px;
+    border-radius: 10px;
+    font-family: "Avenir", "Avenir Next", sans-serif;
+    font-size: 13px;
+    width: 100%;
+    box-sizing: border-box;
+    max-height: 85vh;
+    overflow-y: auto;
+    overflow-x: hidden;
+}
+
+/* Table of contents title */
+#toc-title {
+    color: #FFFFFF !important;
+    font-size: 15px;
+    font-weight: 600;
+    margin-bottom: 15px;
+}
+
+/* Main section links */
+#TOC .nav-link {
+    color: #FFFFFF !important;
+    text-decoration: none;
+    padding: 6px 0;
+    line-height: 1.5;
+    white-space: normal !important;
+    overflow-wrap: anywhere;
+}
+
+/* ALWAYS show subsections */
+#TOC ul.collapse,
+#TOC ul.collapsing {
+    display: block !important;
+    visibility: visible !important;
+    height: auto !important;
+    overflow: visible !important;
+}
+
+/* Indent subsections */
+#TOC ul ul .nav-link {
+    padding-left: 18px;
+    font-size: 12px;
+    color: #DDDDDD !important;
+}
+
+/* Blue hover highlighting */
+#TOC .nav-link:hover {
+    color: #6CB4EE !important;
+}
+
+/* Blue active section */
+#TOC .nav-link.active,
+#TOC ul ul .nav-link.active {
+    color: #6CB4EE !important;
+    font-weight: 700;
+}
+
+/* Prevent table of contents from
+   overlapping the article */
+#quarto-content {
+    min-width: 0;
+}
+
+main.content {
+    min-width: 0;
+}
+
+/* Responsive layout */
+@media (max-width: 991px) {
+    #TOC {
+        max-height: none;
+    }
+}
+
+/* Keep the table of contents in its sidebar */
+#quarto-margin-sidebar {
+    min-width: 0;
+    max-width: 100%;
+}
+
+/* Prevent sidebar from extending into article */
+#TOC {
+    width: 100%;
+    max-width: 100%;
+    box-sizing: border-box;
+    position: relative;
+}
+
+/* Keep article content within its column */
+main.content {
+    width: 100%;
+    max-width: 100%;
+    min-width: 0;
+}
+
+/* Prevent wide visualizations from overlapping sidebar */
+.cell-output-display {
+    max-width: 100%;
+    overflow-x: auto;
+}
+
+/* Keep Plotly graphs inside article */
+.js-plotly-plot,
+.plotly-graph-div {
+    max-width: 100%;
+}
+
+/* Keep tables within article */
+table {
+    max-width: 100%;
+}
